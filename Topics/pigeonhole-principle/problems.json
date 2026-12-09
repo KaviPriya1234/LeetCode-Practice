@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "pigeonhole-principle",
+    "name": "Pigeonhole Principle",
+    "tagId": "87235"
+  },
+  "updatedAt": "2026-12-09T04:33:22.884Z",
+  "problems": [
+    {
+      "frontendId": "523",
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "problemName": "0523-continuous-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/",
+      "folderPath": "0523-continuous-subarray-sum/",
+      "readmePath": "0523-continuous-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0523-continuous-subarray-sum.java",
+          "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
+          "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
+          "lastSyncedAt": "2026-12-09T04:33:22.884Z"
+        }
+      ]
+    }
+  ]
+}
