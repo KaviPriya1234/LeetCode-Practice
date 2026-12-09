@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:32:55.857Z",
+  "updatedAt": "2026-12-09T04:33:22.884Z",
   "problems": [
     {
       "frontendId": "108",
@@ -44,6 +44,26 @@
           "path": "0120-triangle/0120-triangle.java",
           "sha": "0cee67dbf710982705f1cbe412392b0287215654",
           "lastSyncedAt": "2026-12-09T04:32:55.857Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "523",
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "problemName": "0523-continuous-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/",
+      "folderPath": "0523-continuous-subarray-sum/",
+      "readmePath": "0523-continuous-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0523-continuous-subarray-sum.java",
+          "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
+          "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
+          "lastSyncedAt": "2026-12-09T04:33:22.884Z"
         }
       ]
     }
