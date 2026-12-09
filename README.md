@@ -6,7 +6,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 53 | 39 | 13 | 1 |
+| 54 | 39 | 14 | 1 |
 
 ## Activity
 
@@ -29,22 +29,22 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-03 | 3 |
 | 2026-12-04 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-09 | 2 |
+| 2026-12-09 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 45% |
+| Array | 24 | 44% |
 | Math | 16 | 30% |
+| Two Pointers | 11 | 20% |
 | Hash Table | 10 | 19% |
-| Two Pointers | 10 | 19% |
 | Linked List | 8 | 15% |
+| String | 8 | 15% |
 | Prefix Sum | 7 | 13% |
 | Recursion | 7 | 13% |
-| String | 7 | 13% |
 | Sorting | 5 | 9% |
-| Binary Search | 4 | 8% |
+| Binary Search | 4 | 7% |
 
 ## Topics
 
@@ -78,8 +78,8 @@ Java coding practice – LeetCode problems and solutions.
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 7 |
+| [String](Topics/string/) | 8 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 11 |
 <!---LeetHub Summary End-->
