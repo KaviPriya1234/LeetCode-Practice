@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-09T04:32:11.515Z",
+  "updatedAt": "2026-12-09T04:39:43.612Z",
   "problems": [
     {
       "frontendId": "108",
@@ -24,6 +24,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "9105205b253f8619f00286a2d9d211c18df1f591",
           "lastSyncedAt": "2026-12-09T04:32:11.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "0110-balanced-binary-tree/",
+      "readmePath": "0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0110-balanced-binary-tree.c",
+          "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.c",
+          "sha": "91627b3c4558ab45950b0a378bf75c0cbff02325",
+          "lastSyncedAt": "2026-12-09T04:39:43.612Z"
         }
       ]
     }
