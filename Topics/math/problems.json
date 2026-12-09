@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:51:40.991Z",
+  "updatedAt": "2026-12-09T04:52:19.747Z",
   "problems": [
     {
       "frontendId": "2",
@@ -263,7 +263,7 @@
           "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.c",
           "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.c",
           "sha": "73072c9bc35a2c2c4cb587584020a6f9fb1fab45",
-          "lastSyncedAt": "2026-12-09T04:43:22.749Z"
+          "lastSyncedAt": "2026-12-09T04:52:19.747Z"
         }
       ]
     },
