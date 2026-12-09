@@ -5,7 +5,7 @@
     "name": "Pigeonhole Principle",
     "tagId": "87235"
   },
-  "updatedAt": "2026-12-09T04:47:22.301Z",
+  "updatedAt": "2026-12-09T05:42:19.465Z",
   "problems": [
     {
       "frontendId": "523",
@@ -23,7 +23,7 @@
           "filename": "0523-continuous-subarray-sum.java",
           "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
           "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
-          "lastSyncedAt": "2026-12-09T04:47:22.301Z"
+          "lastSyncedAt": "2026-12-09T05:42:19.465Z"
         }
       ]
     }
