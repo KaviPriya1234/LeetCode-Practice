@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-09T04:49:52.271Z",
+  "updatedAt": "2026-12-09T04:52:24.149Z",
   "problems": [
     {
       "frontendId": "69",
@@ -83,7 +83,7 @@
           "filename": "1351-count-negative-numbers-in-a-sorted-matrix.c",
           "path": "1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.c",
           "sha": "ab119c667b0584983b36467b57a047fc76b6c3b9",
-          "lastSyncedAt": "2026-12-09T04:43:32.539Z"
+          "lastSyncedAt": "2026-12-09T04:52:24.149Z"
         }
       ]
     }
