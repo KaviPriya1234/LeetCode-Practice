@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:48:56.083Z",
+  "updatedAt": "2026-12-09T04:49:04.722Z",
   "problems": [
     {
       "frontendId": "1",
@@ -483,7 +483,7 @@
           "filename": "2574-left-and-right-sum-differences.java",
           "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
           "sha": "9be45d1952d0909fa3f5d4ae1f91a41dfff77897",
-          "lastSyncedAt": "2026-12-09T04:37:06.961Z"
+          "lastSyncedAt": "2026-12-09T04:49:04.722Z"
         }
       ]
     }
