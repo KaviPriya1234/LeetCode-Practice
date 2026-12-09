@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-09T04:39:05.881Z",
+  "updatedAt": "2026-12-09T04:39:24.103Z",
   "problems": [
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0231-power-of-two.c",
+          "path": "0231-power-of-two/0231-power-of-two.c",
+          "sha": "e18cc2ebddeb882f384f0691597ab3554e1468a3",
+          "lastSyncedAt": "2026-12-09T04:39:24.103Z"
+        }
+      ]
+    },
     {
       "frontendId": "326",
       "title": "Power of Three",
