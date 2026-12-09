@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-09T05:44:01.025Z",
+  "updatedAt": "2026-12-09T10:22:48.605Z",
   "problems": [
     {
       "frontendId": "303",
@@ -43,7 +43,7 @@
           "filename": "0523-continuous-subarray-sum.java",
           "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
           "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
-          "lastSyncedAt": "2026-12-09T05:42:19.465Z"
+          "lastSyncedAt": "2026-12-09T10:22:48.605Z"
         }
       ]
     },
