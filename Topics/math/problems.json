@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T05:42:16.240Z",
+  "updatedAt": "2026-12-09T05:42:19.465Z",
   "problems": [
     {
       "frontendId": "2",
@@ -243,7 +243,7 @@
           "filename": "0523-continuous-subarray-sum.java",
           "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
           "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
-          "lastSyncedAt": "2026-12-09T04:47:22.301Z"
+          "lastSyncedAt": "2026-12-09T05:42:19.465Z"
         }
       ]
     },
