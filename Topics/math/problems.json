@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:33:22.884Z",
+  "updatedAt": "2026-12-09T04:37:38.086Z",
   "problems": [
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "0069-sqrtx/",
+      "readmePath": "0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0069-sqrtx.c",
+          "path": "0069-sqrtx/0069-sqrtx.c",
+          "sha": "6c67e22c6ca3034d421eff1407935d939d97a4d5",
+          "lastSyncedAt": "2026-12-09T04:37:38.086Z"
+        }
+      ]
+    },
     {
       "frontendId": "507",
       "title": "Perfect Number",
