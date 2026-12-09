@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:36:49.725Z",
+  "updatedAt": "2026-12-09T04:37:06.961Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.java",
           "sha": "e4501783a7d38d9a58ab5a1c6676ce31242b8e09",
           "lastSyncedAt": "2026-12-09T04:33:53.566Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "2574-left-and-right-sum-differences/",
+      "readmePath": "2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2574-left-and-right-sum-differences.java",
+          "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
+          "sha": "9be45d1952d0909fa3f5d4ae1f91a41dfff77897",
+          "lastSyncedAt": "2026-12-09T04:37:06.961Z"
         }
       ]
     }
