@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T05:46:09.721Z",
+  "updatedAt": "2026-12-09T05:50:00.814Z",
   "problems": [
     {
       "frontendId": "18",
@@ -103,7 +103,7 @@
           "filename": "0747-largest-number-at-least-twice-of-others.c",
           "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.c",
           "sha": "ad691c3af7674692c4012315b23c7355520a5a2e",
-          "lastSyncedAt": "2026-12-09T04:52:52.310Z"
+          "lastSyncedAt": "2026-12-09T05:50:00.814Z"
         }
       ]
     }
