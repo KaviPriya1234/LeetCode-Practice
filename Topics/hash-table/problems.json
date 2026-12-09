@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T04:42:19.777Z",
+  "updatedAt": "2026-12-09T04:43:07.083Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.java",
           "sha": "e4501783a7d38d9a58ab5a1c6676ce31242b8e09",
           "lastSyncedAt": "2026-12-09T04:33:53.566Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1748-sum-of-unique-elements.c",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.c",
+          "sha": "75c867c0241fb607a3555ccc4bb927d38a022abe",
+          "lastSyncedAt": "2026-12-09T04:43:07.083Z"
         }
       ]
     }
