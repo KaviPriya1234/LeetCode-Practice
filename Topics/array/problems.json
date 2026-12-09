@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T05:42:33.547Z",
+  "updatedAt": "2026-12-09T05:42:40.957Z",
   "problems": [
     {
       "frontendId": "1",
@@ -363,7 +363,7 @@
           "filename": "0930-binary-subarrays-with-sum.java",
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
           "sha": "e14b22e21ddee20a7124d479edc8cb699f7e0367",
-          "lastSyncedAt": "2026-12-09T04:47:44.639Z"
+          "lastSyncedAt": "2026-12-09T05:42:40.957Z"
         }
       ]
     },
