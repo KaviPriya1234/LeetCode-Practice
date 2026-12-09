@@ -6,7 +6,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 54 | 39 | 14 | 1 |
+| 55 | 39 | 15 | 1 |
 
 ## Activity
 
@@ -29,28 +29,28 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-03 | 3 |
 | 2026-12-04 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-09 | 3 |
+| 2026-12-09 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 44% |
-| Math | 16 | 30% |
+| Array | 25 | 45% |
+| Math | 16 | 29% |
+| Hash Table | 11 | 20% |
 | Two Pointers | 11 | 20% |
-| Hash Table | 10 | 19% |
+| String | 9 | 16% |
 | Linked List | 8 | 15% |
-| String | 8 | 15% |
 | Prefix Sum | 7 | 13% |
 | Recursion | 7 | 13% |
-| Sorting | 5 | 9% |
+| Sorting | 6 | 11% |
 | Binary Search | 4 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
+| [Array](Topics/array/) | 25 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -64,7 +64,7 @@ Java coding practice – LeetCode problems and solutions.
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 10 |
+| [Hash Table](Topics/hash-table/) | 11 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 16 |
@@ -76,9 +76,9 @@ Java coding practice – LeetCode problems and solutions.
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
-| [Sorting](Topics/sorting/) | 5 |
+| [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 8 |
+| [String](Topics/string/) | 9 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 11 |
