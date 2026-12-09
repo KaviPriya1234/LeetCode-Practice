@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T04:32:55.857Z",
+  "updatedAt": "2026-12-09T04:37:58.847Z",
   "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "0070-climbing-stairs/",
+      "readmePath": "0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0070-climbing-stairs.c",
+          "path": "0070-climbing-stairs/0070-climbing-stairs.c",
+          "sha": "7e9b8c1768bc423e58e424b35d19939511054f88",
+          "lastSyncedAt": "2026-12-09T04:37:58.847Z"
+        }
+      ]
+    },
     {
       "frontendId": "120",
       "title": "Triangle",
