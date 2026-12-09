@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-09T04:45:48.807Z",
+  "updatedAt": "2026-12-09T04:45:57.307Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.c",
           "sha": "3086741de1cc4736c01f26bea6a4cdf98c925e59",
           "lastSyncedAt": "2026-12-09T04:41:03.342Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0141-linked-list-cycle.c",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.c",
+          "sha": "8a836613053af438cb11b84114def8be1dbeae58",
+          "lastSyncedAt": "2026-12-09T04:45:57.307Z"
         }
       ]
     },
