@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T04:40:17.202Z",
+  "updatedAt": "2026-12-09T04:45:03.254Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "0020-valid-parentheses/",
+      "readmePath": "0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0020-valid-parentheses.c",
+          "path": "0020-valid-parentheses/0020-valid-parentheses.c",
+          "sha": "ac38500ddbca5c5455fb3a3f5547cc493ed6b772",
+          "lastSyncedAt": "2026-12-09T04:45:03.254Z"
+        }
+      ]
+    },
     {
       "frontendId": "125",
       "title": "Valid Palindrome",
