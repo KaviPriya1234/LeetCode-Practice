@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:43:22.749Z",
+  "updatedAt": "2026-12-09T04:43:51.683Z",
   "problems": [
     {
       "frontendId": "2",
@@ -264,6 +264,26 @@
           "path": "1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.c",
           "sha": "5408a92c10ad00c85e526ffc9414d99c66f73a47",
           "lastSyncedAt": "2026-12-09T04:42:10.374Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3099",
+      "title": "Harshad Number",
+      "slug": "harshad-number",
+      "problemName": "3099-harshad-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/harshad-number/",
+      "folderPath": "3099-harshad-number/",
+      "readmePath": "3099-harshad-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "3099-harshad-number.c",
+          "path": "3099-harshad-number/3099-harshad-number.c",
+          "sha": "e3c1da309672f469cec4b74d19be4156e1f23573",
+          "lastSyncedAt": "2026-12-09T04:43:51.683Z"
         }
       ]
     }
