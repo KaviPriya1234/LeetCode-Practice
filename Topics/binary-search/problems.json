@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-09T04:37:38.086Z",
+  "updatedAt": "2026-12-09T04:38:34.431Z",
   "problems": [
     {
       "frontendId": "69",
@@ -24,6 +24,26 @@
           "path": "0069-sqrtx/0069-sqrtx.c",
           "sha": "6c67e22c6ca3034d421eff1407935d939d97a4d5",
           "lastSyncedAt": "2026-12-09T04:37:38.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "0367-valid-perfect-square/",
+      "readmePath": "0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0367-valid-perfect-square.py",
+          "path": "0367-valid-perfect-square/0367-valid-perfect-square.py",
+          "sha": "1ebb8a120f42c5102d87e921796dbcc73ac8db18",
+          "lastSyncedAt": "2026-12-09T04:38:34.431Z"
         }
       ]
     }
