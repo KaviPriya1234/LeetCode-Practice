@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T04:36:49.725Z",
+  "updatedAt": "2026-12-09T04:38:46.476Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.java",
           "sha": "25bc6ba97c13e095a20e3d381a83529f744c4fce",
           "lastSyncedAt": "2026-12-09T04:35:41.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0409-longest-palindrome.c",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.c",
+          "sha": "9dfd647be2257218af83f44c0e3abdfc6c4f8180",
+          "lastSyncedAt": "2026-12-09T04:38:46.476Z"
         }
       ]
     },
