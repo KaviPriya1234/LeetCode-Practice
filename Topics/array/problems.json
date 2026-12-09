@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T10:23:13.432Z",
+  "updatedAt": "2026-12-09T11:39:30.670Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0027-remove-element/0027-remove-element.c",
           "sha": "67f6d6eebea107c9436c3ebfcdf0f47222ed8fb1",
           "lastSyncedAt": "2026-12-09T05:45:34.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "621ebc48d5a0dfd38e7523248740ee291e6d09e9",
+          "lastSyncedAt": "2026-12-09T11:39:30.670Z"
         }
       ]
     },
