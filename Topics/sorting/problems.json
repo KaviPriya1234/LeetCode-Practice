@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T05:43:21.383Z",
+  "updatedAt": "2026-12-09T05:44:29.060Z",
   "problems": [
     {
       "frontendId": "18",
@@ -83,7 +83,7 @@
           "filename": "0414-third-maximum-number.c",
           "path": "0414-third-maximum-number/0414-third-maximum-number.c",
           "sha": "a2cc6c4dc3fd5a7d7dfe5899af3114b7153e5781",
-          "lastSyncedAt": "2026-12-09T04:49:44.099Z"
+          "lastSyncedAt": "2026-12-09T05:44:29.060Z"
         }
       ]
     },
