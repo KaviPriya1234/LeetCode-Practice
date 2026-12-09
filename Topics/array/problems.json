@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:47:22.301Z",
+  "updatedAt": "2026-12-09T04:47:35.820Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0974-subarray-sums-divisible-by-k.java",
           "path": "0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.java",
           "sha": "e4501783a7d38d9a58ab5a1c6676ce31242b8e09",
-          "lastSyncedAt": "2026-12-09T04:33:53.566Z"
+          "lastSyncedAt": "2026-12-09T04:47:35.820Z"
         }
       ]
     },
