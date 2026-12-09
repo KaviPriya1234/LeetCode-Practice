@@ -6,7 +6,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 52 | 39 | 13 | 0 |
+| 53 | 39 | 13 | 1 |
 
 ## Activity
 
@@ -29,21 +29,21 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-03 | 3 |
 | 2026-12-04 | 3 |
 | 2026-12-08 | 1 |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 46% |
-| Math | 16 | 31% |
+| Array | 24 | 45% |
+| Math | 16 | 30% |
 | Hash Table | 10 | 19% |
 | Two Pointers | 10 | 19% |
-| Linked List | 7 | 13% |
+| Linked List | 8 | 15% |
 | Prefix Sum | 7 | 13% |
 | Recursion | 7 | 13% |
 | String | 7 | 13% |
-| Sorting | 5 | 10% |
+| Sorting | 5 | 9% |
 | Binary Search | 4 | 8% |
 
 ## Topics
@@ -60,15 +60,17 @@ Java coding practice – LeetCode problems and solutions.
 | [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
+| [Merge Sort](Topics/merge-sort/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
@@ -77,6 +79,7 @@ Java coding practice – LeetCode problems and solutions.
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 7 |
+| [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
 <!---LeetHub Summary End-->
