@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:32:11.515Z",
+  "updatedAt": "2026-12-09T04:32:55.857Z",
   "problems": [
     {
       "frontendId": "108",
@@ -24,6 +24,26 @@
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "9105205b253f8619f00286a2d9d211c18df1f591",
           "lastSyncedAt": "2026-12-09T04:32:11.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0120-triangle.java",
+          "path": "0120-triangle/0120-triangle.java",
+          "sha": "0cee67dbf710982705f1cbe412392b0287215654",
+          "lastSyncedAt": "2026-12-09T04:32:55.857Z"
         }
       ]
     }
