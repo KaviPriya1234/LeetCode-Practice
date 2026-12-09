@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T04:43:07.083Z",
+  "updatedAt": "2026-12-09T04:45:57.307Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.java",
           "sha": "1f67a139abbae477e65656fea2df88c857aea872",
           "lastSyncedAt": "2026-12-09T04:36:06.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0141-linked-list-cycle.c",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.c",
+          "sha": "8a836613053af438cb11b84114def8be1dbeae58",
+          "lastSyncedAt": "2026-12-09T04:45:57.307Z"
         }
       ]
     },
