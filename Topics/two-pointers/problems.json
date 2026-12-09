@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-09T05:50:54.496Z",
+  "updatedAt": "2026-12-09T10:35:27.093Z",
   "problems": [
     {
       "frontendId": "18",
@@ -204,6 +204,26 @@
           "path": "0344-reverse-string/0344-reverse-string.java",
           "sha": "4a8f65df16ad8c82e9707f050944a521dc2a0f9c",
           "lastSyncedAt": "2026-12-09T05:43:35.721Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "0443-string-compression/",
+      "readmePath": "0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0443-string-compression.java",
+          "path": "0443-string-compression/0443-string-compression.java",
+          "sha": "f2300940a395b2f1a0a534253ab57a6d20736586",
+          "lastSyncedAt": "2026-12-09T10:35:27.093Z"
         }
       ]
     }
