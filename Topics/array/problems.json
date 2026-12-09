@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:37:18.811Z",
+  "updatedAt": "2026-12-09T04:38:16.754Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
           "sha": "40cfa355ba2faefe75667a19c9764441e03ac0dc",
           "lastSyncedAt": "2026-12-09T04:37:18.811Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0414-third-maximum-number.c",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.c",
+          "sha": "a2cc6c4dc3fd5a7d7dfe5899af3114b7153e5781",
+          "lastSyncedAt": "2026-12-09T04:38:16.754Z"
         }
       ]
     },
