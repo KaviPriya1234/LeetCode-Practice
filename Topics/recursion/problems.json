@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-09T04:39:05.881Z",
+  "problems": [
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "0326-power-of-three/",
+      "readmePath": "0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0326-power-of-three.c",
+          "path": "0326-power-of-three/0326-power-of-three.c",
+          "sha": "5c831a92fb285ae70ec410feb4f934b9c83a93a9",
+          "lastSyncedAt": "2026-12-09T04:39:05.881Z"
+        }
+      ]
+    }
+  ]
+}
