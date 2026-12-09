@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T05:49:47.972Z",
+  "updatedAt": "2026-12-09T10:22:36.914Z",
   "problems": [
     {
       "frontendId": "70",
@@ -43,7 +43,7 @@
           "filename": "0120-triangle.java",
           "path": "0120-triangle/0120-triangle.java",
           "sha": "0cee67dbf710982705f1cbe412392b0287215654",
-          "lastSyncedAt": "2026-12-09T05:42:10.557Z"
+          "lastSyncedAt": "2026-12-09T10:22:36.914Z"
         }
       ]
     },
