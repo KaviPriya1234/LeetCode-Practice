@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T04:34:09.585Z",
+  "updatedAt": "2026-12-09T04:35:41.739Z",
   "problems": [
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "25bc6ba97c13e095a20e3d381a83529f744c4fce",
+          "lastSyncedAt": "2026-12-09T04:35:41.739Z"
+        }
+      ]
+    },
     {
       "frontendId": "523",
       "title": "Continuous Subarray Sum",
