@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-09T04:51:27.950Z",
+  "updatedAt": "2026-12-09T04:53:31.292Z",
   "problems": [
     {
       "frontendId": "2",
@@ -143,7 +143,7 @@
           "filename": "0328-odd-even-linked-list.c",
           "path": "0328-odd-even-linked-list/0328-odd-even-linked-list.c",
           "sha": "ab4370dd36c2943f4e7e7eb84721b9540f6986d7",
-          "lastSyncedAt": "2026-12-09T04:45:23.931Z"
+          "lastSyncedAt": "2026-12-09T04:53:31.292Z"
         }
       ]
     }
