@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:42:10.374Z",
+  "updatedAt": "2026-12-09T04:43:22.749Z",
   "problems": [
     {
       "frontendId": "2",
@@ -204,6 +204,26 @@
           "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
           "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
           "lastSyncedAt": "2026-12-09T04:33:22.884Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "problemName": "1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "folderPath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "readmePath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.c",
+          "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.c",
+          "sha": "73072c9bc35a2c2c4cb587584020a6f9fb1fab45",
+          "lastSyncedAt": "2026-12-09T04:43:22.749Z"
         }
       ]
     },
