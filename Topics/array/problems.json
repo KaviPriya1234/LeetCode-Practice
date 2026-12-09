@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T04:37:06.961Z",
+  "updatedAt": "2026-12-09T04:37:18.811Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "8f0e2fc899f6b54680fa39a8d06ab2d7dbbc18c2",
           "lastSyncedAt": "2026-12-09T04:35:14.571Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "0303-range-sum-query-immutable/",
+      "readmePath": "0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0303-range-sum-query-immutable.java",
+          "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
+          "sha": "40cfa355ba2faefe75667a19c9764441e03ac0dc",
+          "lastSyncedAt": "2026-12-09T04:37:18.811Z"
         }
       ]
     },
