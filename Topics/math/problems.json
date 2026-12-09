@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:33:10.190Z",
+  "updatedAt": "2026-12-09T04:33:22.884Z",
   "problems": [
     {
       "frontendId": "507",
@@ -24,6 +24,26 @@
           "path": "0507-perfect-number/0507-perfect-number.java",
           "sha": "c027ae6d5b07c54a73ac2cd9afb11e1c845e6958",
           "lastSyncedAt": "2026-12-09T04:33:10.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "523",
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "problemName": "0523-continuous-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/",
+      "folderPath": "0523-continuous-subarray-sum/",
+      "readmePath": "0523-continuous-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0523-continuous-subarray-sum.java",
+          "path": "0523-continuous-subarray-sum/0523-continuous-subarray-sum.java",
+          "sha": "74c48c62ed79b1d48247ed7526124fe3a78e0c49",
+          "lastSyncedAt": "2026-12-09T04:33:22.884Z"
         }
       ]
     }
