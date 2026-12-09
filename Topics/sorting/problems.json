@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T04:42:19.777Z",
+  "updatedAt": "2026-12-09T04:44:17.660Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.c",
           "sha": "a2cc6c4dc3fd5a7d7dfe5899af3114b7153e5781",
           "lastSyncedAt": "2026-12-09T04:38:16.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "747",
+      "title": "Largest Number At Least Twice of Others",
+      "slug": "largest-number-at-least-twice-of-others",
+      "problemName": "0747-largest-number-at-least-twice-of-others",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
+      "folderPath": "0747-largest-number-at-least-twice-of-others/",
+      "readmePath": "0747-largest-number-at-least-twice-of-others/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0747-largest-number-at-least-twice-of-others.c",
+          "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.c",
+          "sha": "ad691c3af7674692c4012315b23c7355520a5a2e",
+          "lastSyncedAt": "2026-12-09T04:44:17.660Z"
         }
       ]
     }
