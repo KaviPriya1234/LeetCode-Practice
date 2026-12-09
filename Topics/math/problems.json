@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-09T04:49:32.521Z",
+  "updatedAt": "2026-12-09T04:49:52.271Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0367-valid-perfect-square.py",
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.py",
           "sha": "1ebb8a120f42c5102d87e921796dbcc73ac8db18",
-          "lastSyncedAt": "2026-12-09T04:38:34.431Z"
+          "lastSyncedAt": "2026-12-09T04:49:52.271Z"
         }
       ]
     },
