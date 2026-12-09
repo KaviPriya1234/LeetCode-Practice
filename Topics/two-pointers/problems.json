@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-09T04:35:00.270Z",
+  "updatedAt": "2026-12-09T04:35:14.571Z",
   "problems": [
     {
       "frontendId": "151",
@@ -24,6 +24,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
           "sha": "b5f5f790153534befec439974c104c99705bba9d",
           "lastSyncedAt": "2026-12-09T04:35:00.270Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0283-move-zeroes.java",
+          "path": "0283-move-zeroes/0283-move-zeroes.java",
+          "sha": "8f0e2fc899f6b54680fa39a8d06ab2d7dbbc18c2",
+          "lastSyncedAt": "2026-12-09T04:35:14.571Z"
         }
       ]
     }
