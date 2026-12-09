@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-09T10:23:05.031Z",
+  "updatedAt": "2026-12-09T10:23:13.432Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0930-binary-subarrays-with-sum.java",
           "path": "0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
           "sha": "e14b22e21ddee20a7124d479edc8cb699f7e0367",
-          "lastSyncedAt": "2026-12-09T05:42:40.957Z"
+          "lastSyncedAt": "2026-12-09T10:23:13.432Z"
         }
       ]
     },
