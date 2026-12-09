@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T05:50:24.657Z",
+  "updatedAt": "2026-12-09T10:35:27.093Z",
   "problems": [
     {
       "frontendId": "20",
@@ -124,6 +124,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.c",
           "sha": "9dfd647be2257218af83f44c0e3abdfc6c4f8180",
           "lastSyncedAt": "2026-12-09T05:44:42.779Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "0443-string-compression/",
+      "readmePath": "0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0443-string-compression.java",
+          "path": "0443-string-compression/0443-string-compression.java",
+          "sha": "f2300940a395b2f1a0a534253ab57a6d20736586",
+          "lastSyncedAt": "2026-12-09T10:35:27.093Z"
         }
       ]
     },
