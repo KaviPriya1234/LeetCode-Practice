@@ -6,7 +6,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 57 | 41 | 15 | 1 |
+| 58 | 42 | 15 | 1 |
 
 ## Activity
 
@@ -29,21 +29,21 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-04 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 4 |
-| 2026-12-11 | 2 |
+| 2026-12-11 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 27 | 47% |
-| Math | 17 | 30% |
-| Hash Table | 11 | 19% |
-| Two Pointers | 11 | 19% |
+| Math | 18 | 31% |
+| Hash Table | 12 | 21% |
+| Two Pointers | 12 | 21% |
 | String | 9 | 16% |
 | Linked List | 8 | 14% |
 | Prefix Sum | 7 | 12% |
 | Recursion | 7 | 12% |
-| Sorting | 6 | 11% |
+| Sorting | 6 | 10% |
 | Binary Search | 4 | 7% |
 
 ## Topics
@@ -62,12 +62,12 @@ Java coding practice – LeetCode problems and solutions.
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
-| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 11 |
+| [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
-| [Math](Topics/math/) | 17 |
+| [Math](Topics/math/) | 18 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -82,5 +82,5 @@ Java coding practice – LeetCode problems and solutions.
 | [String](Topics/string/) | 9 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 12 |
 <!---LeetHub Summary End-->
