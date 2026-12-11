@@ -6,7 +6,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 40 | 15 | 1 |
+| 57 | 41 | 15 | 1 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-04 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 4 |
-| 2026-12-11 | 1 |
+| 2026-12-11 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 46% |
+| Array | 27 | 47% |
 | Math | 17 | 30% |
-| Hash Table | 11 | 20% |
-| Two Pointers | 11 | 20% |
+| Hash Table | 11 | 19% |
+| Two Pointers | 11 | 19% |
 | String | 9 | 16% |
 | Linked List | 8 | 14% |
-| Prefix Sum | 7 | 13% |
-| Recursion | 7 | 13% |
+| Prefix Sum | 7 | 12% |
+| Recursion | 7 | 12% |
 | Sorting | 6 | 11% |
 | Binary Search | 4 | 7% |
 
@@ -50,7 +50,7 @@ Java coding practice – LeetCode problems and solutions.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 27 |
+| [Array](Topics/array/) | 28 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -75,6 +75,7 @@ Java coding practice – LeetCode problems and solutions.
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Recursion](Topics/recursion/) | 7 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 2 |
