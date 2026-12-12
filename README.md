@@ -6,17 +6,16 @@ Java coding practice – LeetCode problems and solutions.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 58 | 42 | 15 | 1 |
+| 59 | 43 | 15 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 19 |
+| 2 days | 4 days | 20 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-10-28 | 3 |
 | 2025-11-04 | 8 |
 | 2026-02-06 | 4 |
 | 2026-02-15 | 2 |
@@ -30,27 +29,28 @@ Java coding practice – LeetCode problems and solutions.
 | 2026-12-08 | 1 |
 | 2026-12-09 | 4 |
 | 2026-12-11 | 3 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 47% |
+| Array | 28 | 47% |
 | Math | 18 | 31% |
-| Hash Table | 12 | 21% |
-| Two Pointers | 12 | 21% |
-| String | 9 | 16% |
+| Two Pointers | 13 | 22% |
+| Hash Table | 12 | 20% |
+| String | 9 | 15% |
 | Linked List | 8 | 14% |
 | Prefix Sum | 7 | 12% |
 | Recursion | 7 | 12% |
-| Sorting | 6 | 10% |
+| Sorting | 7 | 12% |
 | Binary Search | 4 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 28 |
+| [Array](Topics/array/) | 29 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -77,10 +77,10 @@ Java coding practice – LeetCode problems and solutions.
 | [Recursion](Topics/recursion/) | 7 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
-| [Sorting](Topics/sorting/) | 6 |
+| [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 9 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 12 |
+| [Two Pointers](Topics/two-pointers/) | 13 |
 <!---LeetHub Summary End-->
